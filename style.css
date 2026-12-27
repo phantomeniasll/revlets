@@ -72,13 +72,12 @@ a { color: var(--frog); text-underline-offset: 3px; }
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "title" "media" "join" "intro";
+  grid-template-areas: "title" "media" "join";
   gap: 16px;
   padding-block: 4px 32px;
 }
 .title { grid-area: title; }
 .media { grid-area: media; }
-.intro { grid-area: intro; }
 .join { grid-area: join; }
 
 .shiftlights { display: flex; gap: 5px; margin-bottom: 8px; }
@@ -147,8 +146,6 @@ h1 .frog { color: var(--frog); }
 }
 figcaption { margin-top: 10px; text-align: center; font-size: 13px; color: var(--muted); }
 
-/* intro */
-.lede { font-size: 17px; line-height: 1.45; max-width: 34em; }
 
 .btn {
   display: block;
@@ -239,8 +236,8 @@ a[rel~="license"] { white-space: nowrap; }
   .bar, .hero, footer { padding-inline: 32px; }
   .hero {
     grid-template-columns: minmax(0, 1fr) minmax(0, .9fr);
-    grid-template-areas: "title media" "intro media" "join media";
-    grid-template-rows: auto auto 1fr;
+    grid-template-areas: "title media" "join media";
+    grid-template-rows: auto 1fr;
     column-gap: 52px;
     row-gap: 14px;
     align-items: start;
