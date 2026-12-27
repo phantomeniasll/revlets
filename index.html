@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Revlets · Turn your revs into a frog</title>
+  <meta name="description" content="Live engine revs drive animated characters on your phone. Join the Revlets waitlist on Discord.">
+  <meta name="theme-color" content="#151519">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://phantomeniasll.github.io/revlets/">
+  <meta property="og:title" content="Revlets · Turn your revs into a frog">
+  <meta property="og:description" content="Live engine revs drive animated characters on your phone. Join the waitlist on Discord.">
+  <meta property="og:image" content="https://phantomeniasll.github.io/revlets/media/frog-rev-poster.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151519'/%3E%3Ccircle cx='20' cy='22' r='12' fill='%238cf53f'/%3E%3Ccircle cx='44' cy='22' r='12' fill='%238cf53f'/%3E%3Crect x='8' y='24' width='48' height='30' rx='15' fill='%238cf53f'/%3E%3Ccircle cx='20' cy='21' r='5' fill='%23151519'/%3E%3Ccircle cx='44' cy='21' r='5' fill='%23151519'/%3E%3Cpath d='M20 40q12 9 24 0' stroke='%23151519' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="media/fredoka-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <span class="logo">rev<span>lets</span></span>
+    <div class="lang" role="group" aria-label="Language / Sprache">
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+      <button type="button" data-lang="de" aria-pressed="false" lang="de">DE</button>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="title">
+      <div class="shiftlights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <h1 data-i18n-html="headline">Turn your <em class="revs">revs</em> into a <em class="frog">frog.</em></h1>
+    </div>
+
+    <figure class="media">
+      <div class="screen">
+        <video id="clip" autoplay muted loop playsinline preload="auto" width="640" height="640"
+               poster="media/frog-rev-poster.jpg"
+               aria-label="A green frog-car on a pond. Its long tongue climbs a rev counter as the engine revs."
+               data-i18n-aria="videoLabel">
+          <source src="media/frog-rev.mp4" type="video/mp4">
+          <source src="media/frog-rev.webm" type="video/webm">
+        </video>
+        <button type="button" class="playpause" id="playpause" hidden aria-label="Pause video">
+          <span aria-hidden="true"></span>
+        </button>
+      </div>
+      <span class="sticker" aria-hidden="true">braaap!</span>
+      <figcaption data-i18n="caption">The tongue is the rev counter.</figcaption>
+    </figure>
+
+    <section class="join" id="join" aria-labelledby="join-title">
+      <h2 id="join-title" data-i18n="joinTitle">The waitlist is on Discord</h2>
+
+      <a class="btn" id="discord" href="https://discord.gg/RB2EZFbDSA" target="_blank" rel="noopener noreferrer" data-i18n="join">Join the Discord waitlist</a>
+
+      <div class="invite">
+        <code id="invite-text">discord.gg/RB2EZFbDSA</code>
+        <button type="button" class="copy" id="copy" hidden data-i18n="copy">Copy invite</button>
+      </div>
+      <p class="copied" id="copy-status" role="status" aria-live="polite" hidden></p>
+
+      <h3 data-i18n="inside">What's inside</h3>
+      <ul class="perks">
+        <li data-i18n-html="perkCar">Drop your car and year in <b>#your-car</b></li>
+        <li data-i18n-html="perkCharacter">Suggest the next character in <b>#character-ideas</b></li>
+        <li data-i18n="perkBeta">Get early Android beta builds</li>
+      </ul>
+    </section>
+
+    <div class="intro">
+      <p class="lede" data-i18n="lede">Plug a €10 Bluetooth OBD2 adapter into most petrol cars (2001+ EU / 1996+ US) and diesels (2004+), and your live engine revs drive animated characters on your phone.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p class="made" data-i18n="made">Android first · built for a 90s Twingo</p>
+    <p><a class="insta" href="https://instagram.com/therevlets" target="_blank" rel="noopener noreferrer">Instagram @therevlets</a></p>
+    <details id="credits">
+      <summary data-i18n="credits">Credits</summary>
+<!-- credits:start -->
+      <p data-i18n="creditsIntro">For the Revlets app, this page and the @therevlets videos. Thank you all.</p>
+      <h3 data-i18n="creditsApp">3D cars in the app</h3>
+      <p data-i18n="creditsChanged">From Sketchfab. All 3D models were changed: reshaped, recoloured, badges removed, faces added.</p>
+      <ul>
+        <li><a href="https://sketchfab.com/3d-models/renault-twingo-a96fb412e30f450c864f74e2124ac2de" target="_blank" rel="noopener noreferrer">Renault Twingo</a> by GraveDiggerMonsterTruck, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/peugeot-107-buba-ce98b88db02e4e85953e32e37ffdc5f7" target="_blank" rel="noopener noreferrer">peugeot 107 Buba</a> by bekon7831, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/volvo-v70-6a1aed1ffa8741e292d5b9043fdaaf9c" target="_blank" rel="noopener noreferrer">volvo v70 (turned into an S60)</a> by bigslavehd, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/mercedes-benz-sprinter-2006-f69de1315bb049c8946d57f6006acd73" target="_blank" rel="noopener noreferrer">Mercedes Benz Sprinter 2006</a> by Max-7215, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/c6-corvette-90ec23ca50104ad5946377518ec6eeca" target="_blank" rel="noopener noreferrer">C6 Corvette</a> by SamuelTrav, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+      </ul>
+      <h3 data-i18n="creditsCult">3D cult cars in the videos</h3>
+      <p data-i18n="creditsChangedToo">From Sketchfab (Objaverse copy), changed the same way.</p>
+      <ul>
+        <li><a href="https://sketchfab.com/3d-models/21ef0cd01df9462392f927b5aaf86197" target="_blank" rel="noopener noreferrer">VEHICLE - ISETTA</a> by thcyrax3D, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/0d1548037b7641f2b8fb32da8556018e" target="_blank" rel="noopener noreferrer">Fiat Nuova 500F</a> by freeReef, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/0a79e91d3c3447e19c8c0c3339557a0b" target="_blank" rel="noopener noreferrer">TRABANT - low poly car model</a> by jasmin.daniel, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/tsUhcbfiXRKN6XODFXz8jMHOWI9" target="_blank" rel="noopener noreferrer">Citroën 2 CV</a> by helijah, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/c6dc0d2275524bb1a43ddc398d2be3bc" target="_blank" rel="noopener noreferrer">VW T1 style Bus Free</a> by robinmikart, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/6c868a7d53d04f04a6319ec016a05c10" target="_blank" rel="noopener noreferrer">Reliant-regal-supervan</a> by 3DDomino, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/300e85f5786f48b3abd5f8ab3851c3a1" target="_blank" rel="noopener noreferrer">Lada Riva 1986</a> by pinokio21, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/41dbc827790b4d67a75d1a41db6f6ae4" target="_blank" rel="noopener noreferrer">Lowpoly Car - Saab 900</a> by luvarv, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/877b82ed48954e08a234dae968b70704" target="_blank" rel="noopener noreferrer">Volkswagen Golf Gti 16V</a> by LePointBAT, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/d316d14bc56c4e88b77390ddd6c4cc87" target="_blank" rel="noopener noreferrer">Renault 5 Turbo</a> by kevincallofdutyyt, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/8bda7836f6514196b7b2fcf32c26d519" target="_blank" rel="noopener noreferrer">Classic Mazda Miata Cabriolet, Low Poly</a> by SentientSundae, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/59a0eaaa2af144b2956957e7032d0221" target="_blank" rel="noopener noreferrer">Toyota AE86 Trueno - Initial D spec</a> by DanielZhabotinsky, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/e453bdae0ee1423ea79f1322db1c7459" target="_blank" rel="noopener noreferrer">(Low-poly) BMW E30 (FL, free download)</a> by KrStolorz, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/f239927bfe2643c1a3e6eb235f58b526" target="_blank" rel="noopener noreferrer">Delorean DMC-12 - Low poly model</a> by DanielZhabotinsky, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://sketchfab.com/3d-models/ff8fb2251dfa4bb9979e7022c5a6666c" target="_blank" rel="noopener noreferrer">Nissan Skyline R34 GT-R</a> by Lexyc16, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+      </ul>
+      <h3 data-i18n="creditsProps">Props in the videos</h3>
+      <p data-i18n="creditsCut">From Wikimedia Commons, cut out.</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Bluetooth_ELM327_OBD2-Scanner_IMG_6321.jpg" target="_blank" rel="noopener noreferrer">Bluetooth ELM327 OBD2-Scanner IMG 6321</a> by Losch, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="license noopener noreferrer">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2020_pair_of_Westcott_scissors_stainless_steel.jpg" target="_blank" rel="noopener noreferrer">2020 pair of Westcott scissors stainless steel</a> by R. Henrik Nilsson, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+      </ul>
+      <h3 data-i18n="creditsPhotos">Car photos in the videos</h3>
+      <p data-i18n="creditsPhotosNote">From Wikimedia Commons. Cut out, number plates blanked, other cars removed from the edge; on the BMW E46 the windows are darkened.</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:1986_Porsche_911_SC.jpg" target="_blank" rel="noopener noreferrer">1986 Porsche 911 SC</a> by Oliver Kurmis, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="license noopener noreferrer">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:BMW_3_Series_Coup%C3%A9_E36_%288894230221%29.jpg" target="_blank" rel="noopener noreferrer">BMW 3 Series Coupé E36 (8894230221)</a> by nakhon100, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="license noopener noreferrer">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Fiat_Multipla_%284548860792%29.jpg" target="_blank" rel="noopener noreferrer">Fiat Multipla (4548860792)</a> by nakhon100, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="license noopener noreferrer">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Mazda_MX-5_Miata_%285198553861%29.jpg" target="_blank" rel="noopener noreferrer">Mazda MX-5 Miata (5198553861)</a> by Michael Gil, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="license noopener noreferrer">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:BMW_3_Series_E46_%285378338773%29.jpg" target="_blank" rel="noopener noreferrer">BMW 3 Series E46 (5378338773)</a> by nakhon100, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="license noopener noreferrer">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2001_%28Y%29_Volkswagen_Golf_V6_4Motion.jpg" target="_blank" rel="noopener noreferrer">2001 (Y) Volkswagen Golf V6 4Motion</a> by Aboutdamnavantime.wiki, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Mazda_MX-5_%28NA%29_Sunburst.jpg" target="_blank" rel="noopener noreferrer">Mazda MX-5 (NA) Sunburst</a> by ucanvance (Vance), <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="license noopener noreferrer">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:1993_Honda_Civic_1.5_DXi_Automatic_%2852855906741%29.jpg" target="_blank" rel="noopener noreferrer">1993 Honda Civic 1.5 DXi Automatic (52855906741)</a> by Rutger van der Maar, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="license noopener noreferrer">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_GT_%28side_view%29_at_14th_Ibaraki_Vintage_Car_Show_%283%29.jpg" target="_blank" rel="noopener noreferrer">Lamborghini Diablo GT (side view) at 14th Ibaraki Vintage Car Show (3)</a> by Aos.1905, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Moscow_-_7-2026_-_Mercedes-Benz_G-Class_AMG.jpg" target="_blank" rel="noopener noreferrer">Moscow - 7-2026 - Mercedes-Benz G-Class AMG</a> by Юрий Д.К., <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:1994_BMW_318is_%28E36%29_coupe_%2824324020542%29.jpg" target="_blank" rel="noopener noreferrer">1994 BMW 318is (E36) coupe (24324020542)</a> by Jeremy (Sydney), <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="license noopener noreferrer">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:1997_%28R%29_Volvo_V70.jpg" target="_blank" rel="noopener noreferrer">1997 (R) Volvo V70</a> by Aboutdamnavantime.wiki, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></li>
+      </ul>
+      <h3 data-i18n="creditsVoice">Voice in the videos</h3>
+      <p>Piper <code>en_US-libritts-high</code>, voice by Piper, trained on <a href="https://openslr.org/60/" target="_blank" rel="noopener noreferrer">LibriTTS</a> (<a href="https://librivox.org/" target="_blank" rel="noopener noreferrer">LibriVox</a> volunteers), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="license noopener noreferrer">CC BY 4.0</a></p>
+<!-- credits:end -->
+      <p>Font: Fredoka (<a href="media/fredoka-OFL.txt">OFL 1.1</a>)</p>
+      <p data-i18n="affiliation">Revlets is not affiliated with any car maker.</p>
+    </details>
+  </footer>
+</body>
+</html>
